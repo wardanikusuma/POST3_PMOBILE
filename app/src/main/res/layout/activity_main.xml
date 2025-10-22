@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/activity_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context="com.example.post3_pmobile.MainActivity">
+
+    <TextView
+        android:id="@+id/judul"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:text="@string/Judul1"
+        android:textAlignment="center"
+        android:textColor="@color/sky_blue"
+        android:textSize="30sp" android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/headerinput1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="45dp"
+        android:paddingLeft="5dp"
+        android:text="Full Name : "
+        android:textSize="18sp" android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/isinama"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="45dp"
+        android:background="@drawable/kolom"
+        android:hint="Enter Your Name"
+        android:inputType="text|textMultiLine|textNoSuggestions"
+        android:paddingLeft="5dp"/>
+
+    <TextView
+        android:id="@+id/headerinput2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="45dp"
+        android:paddingLeft="5dp"
+        android:text="Username : "
+        android:textSize="18sp" android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/isiusername"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="45dp"
+        android:background="@drawable/kolom"
+        android:hint="Enter Your Username"
+        android:inputType="text|textNoSuggestions"
+        android:paddingLeft="5dp"/>
+
+    <TextView
+        android:id="@+id/headerinput3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="45dp"
+        android:paddingLeft="5dp"
+        android:text="Email : "
+        android:textSize="18sp" android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/isiemail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="45dp"
+        android:background="@drawable/kolom"
+        android:hint="Enter Your Email"
+        android:inputType="text|textNoSuggestions"
+        android:paddingLeft="5dp"/>
+
+    <TextView
+        android:id="@+id/headerinput4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="45dp"
+        android:paddingLeft="5dp"
+        android:text="Age : "
+        android:textSize="18sp" android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/isiumur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="45dp"
+        android:background="@drawable/kolom"
+        android:hint="Enter Your Age"
+        android:inputType="number"
+        android:paddingLeft="5dp"/>
+
+    <TextView
+        android:id="@+id/headerinput5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="45dp"
+        android:paddingLeft="5dp"
+        android:text="Gender : "
+        android:textSize="18sp" android:textStyle="bold"/>
+
+    <RadioGroup
+        android:id="@+id/radiogrup1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="45dp">
+
+        <RadioButton
+            android:id="@+id/rdb1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Laki-laki"
+            android:paddingLeft="5dp"
+            android:paddingRight="20dp"/>
+
+        <RadioButton
+            android:id="@+id/rdb2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingLeft="5dp"
+            android:text="Perempuan"/>
+
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/headerinput6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="45dp"
+        android:paddingLeft="5dp"
+        android:text="Password : "
+        android:textSize="18sp" android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/isipassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="45dp"
+        android:background="@drawable/kolom"
+        android:hint="Enter Your Password"
+        android:inputType="textPassword"
+        android:paddingLeft="5dp"/>
+
+    <TextView
+        android:id="@+id/headerinput7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="45dp"
+        android:paddingLeft="5dp"
+        android:text="Confirm Password : "
+        android:textSize="18sp" android:textStyle="bold"/>
+
+    <EditText
+        android:id="@+id/isiconfirm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginEnd="45dp"
+        android:background="@drawable/kolom"
+        android:hint="Re-Enter Your Password"
+        android:inputType="textPassword"
+        android:paddingLeft="5dp"/>
+
+    <Button
+        android:id="@+id/tombolsubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="45dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginEnd="45dp"
+        android:backgroundTint="@color/sky_blue"
+        android:text="@string/tombol"
+        android:textSize="20sp"/> </LinearLayout>
